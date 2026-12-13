@@ -135,6 +135,19 @@ a {
     border-radius: 8px;
 }
 
+.call p {
+    margin: 10px 0;
+    font-size: 20px;
+    font-weight: 300;
+}
+
+
+.call .call-header {
+    font-weight: bold;
+    font-size: 24px;
+}
+
+
 .call button {
     background-color: #3882F6;
     border: 1px solid #F9FAF8;
